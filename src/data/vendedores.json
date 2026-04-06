@@ -1,0 +1,44 @@
+[
+  {
+    "slug": "juan-perez",
+    "nombre": "Juan Pérez",
+    "cargo": "Asesor Técnico Comercial",
+    "telefono": "+5491122334455",
+    "email": "juan.perez@lubricantes.com",
+    "whatsapp": "5491122334455",
+    "especialidad": "Vehículos Livianos y Motos",
+    "imagen": "https://i.pravatar.cc/300?u=juan",
+    "social": {
+      "instagram": "juanperez_lubri",
+      "linkedin": "juanperez-lubri"
+    }
+  },
+  {
+    "slug": "maria-gonzalez",
+    "nombre": "María González",
+    "cargo": "Especialista en Lubricación Industrial",
+    "telefono": "+5491133445566",
+    "email": "maria.gonzalez@lubricantes.com",
+    "whatsapp": "5491133445566",
+    "especialidad": "Transporte Pesado e Industria",
+    "imagen": "https://i.pravatar.cc/300?u=maria",
+    "social": {
+      "instagram": "marialubri_ind",
+      "linkedin": "maria-gonzalez-lubri"
+    }
+  },
+  {
+    "slug": "carlos-rodriguez",
+    "nombre": "Carlos Rodríguez",
+    "cargo": "Ejecutivo de Cuentas B2B",
+    "telefono": "+5491144556677",
+    "email": "carlos.rodriguez@lubricantes.com",
+    "whatsapp": "5491144556677",
+    "especialidad": "Flotas y Lubricentros",
+    "imagen": "https://i.pravatar.cc/300?u=carlos",
+    "social": {
+      "instagram": "carlos_rodriguez_vnt",
+      "linkedin": "carlos-rodriguez-vnt"
+    }
+  }
+]
